@@ -13,5 +13,7 @@ Welcome to the Java_Course wiki!
 * Logic-2  [code](https://github.com/IrenJones/Java_Course/blob/master/JavaCourse/src/homework20170701/Logic2.java)
 
 
+***
+
 Задания с HackerRank:
 * 30 Days of Code [code](https://github.com/IrenJones/Java_Course/tree/master/JavaCourse/src/HackerRank)
