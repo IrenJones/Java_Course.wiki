@@ -11,3 +11,7 @@ Welcome to the Java_Course wiki!
 * Array-3 [code](https://github.com/IrenJones/Java_Course/blob/master/JavaCourse/src/homework20170704/Array3.java)
 * Logic-1 [code](https://github.com/IrenJones/Java_Course/blob/master/JavaCourse/src/homework20170701/Logic1.java)
 * Logic-2 [code](https://github.com/IrenJones/Java_Course/blob/master/JavaCourse/src/homework20170701/Logic2.java)
+
+
+Задания с HackerRank:
+* 30 Days of Code [code](https://github.com/IrenJones/Java_Course/tree/master/JavaCourse/src/HackerRank)
