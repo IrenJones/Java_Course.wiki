@@ -11,7 +11,12 @@ Welcome to the Java_Course wiki!
 * Array-3  [code](https://github.com/IrenJones/Java_Course/blob/master/JavaCourse/src/homework20170704/Array3.java)
 * Logic-1  [code](https://github.com/IrenJones/Java_Course/blob/master/JavaCourse/src/homework20170701/Logic1.java)
 * Logic-2  [code](https://github.com/IrenJones/Java_Course/blob/master/JavaCourse/src/homework20170701/Logic2.java)
-
+* Recursion-1  [code](https://github.com/IrenJones/Trunk_of_Online_Study_Tasks/blob/master/Trunk_of_Code/src/codingBat/Recursion1.java)
+* Recursion-2  [code](https://github.com/IrenJones/Trunk_of_Online_Study_Tasks/blob/master/Trunk_of_Code/src/codingBat/Recursion2.java)
+* Map-1  [code](https://github.com/IrenJones/Trunk_of_Online_Study_Tasks/blob/master/Trunk_of_Code/src/codingBat/Map1.java)
+* Map-2  [code](https://github.com/IrenJones/Trunk_of_Online_Study_Tasks/blob/master/Trunk_of_Code/src/codingBat/Map2.java)
+* Functional-1  [code](https://github.com/IrenJones/Trunk_of_Online_Study_Tasks/blob/master/Trunk_of_Code/src/codingBat/Functional1.java)
+* Functional-2  [code](https://github.com/IrenJones/Trunk_of_Online_Study_Tasks/blob/master/Trunk_of_Code/src/codingBat/Functional2.java)
 
 ***
 
